@@ -18,7 +18,3 @@ The goal is not only to learn subnetting logic, but to practice Test-Driven Deve
   "usableHosts": 2097150
 }
 ```
-
-## Hints
-
-In Java, we can use 
